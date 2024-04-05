@@ -1,1 +1,14 @@
-Welcome to the reports wiki!
+# Aerosense Communication Unit 
+
+This report looks at the Aerosense system's communication unit and future optimizations for such units. 
+
+## First Version 
+
+The node-to-gateway connection is done using Low Energy Bluetooth (BLE) protocols. BLE provides a low-energy communication line for long-range (up to 400 m) node-to-node connections. However, BLE works in relatively low bandwidth (BW) ranges (up to 2 Mhz of BW). 
+<br>
+After several runtime tests with the Aerosense system, it turned out that 0.6 Mhz is the stable BW to deploy BLE. Further, theoretically, a single BLE-based device can act as a master to 7 other slave devices; however, the maximum number of nodes connected to a single BLE-based GW is 5 in the context of the Aerosense, thus, in the scalable scenarios for a farm wind turbine, each 5 Aerosense node requires a master GW. Due to the unique design of the Aerosense node, at a specific time **$t$**, only one node can communicate to the GW, whereas multiple communications would crash the system. 
+
+### Advantages: 
+Following, we go through some advantages of having BLE in the Aerosense system:
+
+1. Energy Consumption  
