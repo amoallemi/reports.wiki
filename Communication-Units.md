@@ -11,4 +11,8 @@ After several runtime tests with the Aerosense system, it turned out that 0.6 Mh
 ### Advantages: 
 Following, we go through some advantages of having BLE in the Aerosense system:
 
-1. Energy Consumption  
+1. Low Energy Consumption 
+2. Embedded in the Wireless SoC domain of the MCU, e.g., CC2652
+3. Low cost
+
+However, the main disadvantage of the BLE for the current version of Aerosense is the data throughput, which is limited to less than 1 Mhz. 
