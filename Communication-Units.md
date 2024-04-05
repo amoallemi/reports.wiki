@@ -42,8 +42,10 @@ What makes UWB so unique? It transmits data across short distances and precisely
 
 | Protocols         | Battery           | Range             | Accuracy         | Cost             | Application      |
 | :---------------: | :---------------: | :---------------: |:---------------: |:---------------: |:---------------: |
-| Row 1, Cell 1     | Row 1, Cell 2     | Row 1, Cell 3     | Row 1, Cell 1    | Row 1, Cell 1    | Row 1, Cell 1    |
-| Row 2, Cell 1     | Row 2, Cell 2     | Row 2, Cell 3     | Row 2, Cell 1    | Row 2, Cell 2    | Row 2, Cell 3    |
-| Row 3, Cell 1     | Row 3, Cell 2     | Row 3, Cell 3     | Row 2, Cell 1    | Row 2, Cell 2    | Row 2, Cell 3    |
+| BLE               | Low   (<49.5 mW)  | up to 400 m       | maximum a meter  | low    | Row 1, Cell 1    |
+| UWB               | Low    (<50 mW)   | up to 200 m       | 10 cm            | low    | Row 2, Cell 3    |
+| ZigBee            | Low (<143.55mW)   | up to 300 m       | N.A.             | Low    | M2M communication    |
+| WiFi              | Row 3, Cell 2     | Row 3, Cell 3     | Row 2, Cell 1    | Row 2, Cell 2    | Row 2, Cell 3    |
+| GPS               | Row 3, Cell 2     | Row 3, Cell 3     | Row 2, Cell 1    | Row 2, Cell 2    | Row 2, Cell 3    |
 
 
